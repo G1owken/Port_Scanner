@@ -1,0 +1,27 @@
+# --- Python Specific ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# --- Environment & Configuration ---
+# Virtual environments
+venv/
+.env
+.venv
+env/
+
+# VS Code settings
+.vscode/
+
+# JSON files
+*.json
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
